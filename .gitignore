@@ -1,0 +1,9 @@
+# Local builds and isolated desktop tests
+/src/obj/
+/src/Sumrak.exe
+/work/
+/.vs/
+*.user
+*.pdb
+*.suo
+Thumbs.db
