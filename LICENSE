@@ -1,23 +1,23 @@
-Лицензия ScreenBlanker • Редакция 1.0
-Автор оригинальной программы ScreenBlanker («Сумрак», Sumrak) — step1ight
+Лицензия «Сумрак» • Редакция 1.0
+Автор оригинальной программы «Сумрак» (Sumrak) — step1ight
 © 2026 step1ight
-https://github.com/step1ight/ScreenBlanker
+https://github.com/step1ight/Sumrak
 
 1. Условия использования
 
-Эта лицензия распространяется на выпуски ScreenBlanker, к которым она приложена, начиная с версии 1.1.1. Под программой здесь понимаются приложение Sumrak.exe, исходный код, скрипты сборки, тесты, документация и графика проекта в пределах прав, которыми распоряжается step1ight.
+Эта лицензия распространяется на выпуски программы «Сумрак», к которым она приложена, начиная с версии 1.1.1. Под программой здесь понимаются приложение Sumrak.exe, исходный код, скрипты сборки, тесты, документация и графика проекта в пределах прав, которыми распоряжается step1ight.
 
 Правообладатель step1ight предоставляет каждому человеку и каждой организации безвозмездную простую (неисключительную) лицензию на весь мир на срок действия исключительного права. Установка, обновление, запуск, изменение или распространение программы на основании этой лицензии означают согласие с её условиями. Ознакомление с текстом лицензии само по себе не означает согласия.
 
 2. Что разрешено
 
-Можно бесплатно скачивать ScreenBlanker с GitHub или из другого законного источника, устанавливать, хранить, копировать и запускать программу на любом числе устройств. Можно изучать исходный код, собирать программу, изменять её, создавать производные версии и вести собственную ветку проекта.
+Можно бесплатно скачивать «Сумрак» с GitHub или из другого законного источника, устанавливать, хранить, копировать и запускать программу на любом числе устройств. Можно изучать исходный код, собирать программу, изменять её, создавать производные версии и вести собственную ветку проекта.
 
-Можно использовать программу для работы и заработка, в том числе во время платных презентаций, трансляций с монетизацией и при оказании услуг. Указывать ScreenBlanker в таких материалах не требуется. Эта лицензия не даёт прав на чужие программы, изображения и другой контент, отображаемый на экранах.
+Можно использовать программу для работы и заработка, в том числе во время платных презентаций, трансляций с монетизацией и при оказании услуг. Указывать «Сумрак» в таких материалах не требуется. Эта лицензия не даёт прав на чужие программы, изображения и другой контент, отображаемый на экранах.
 
 3. Бесплатное распространение и авторство
 
-Можно бесплатно делиться копиями ScreenBlanker, публиковать их для скачивания и распространять программу целиком или по частям, в исходном или собранном виде. При любом распространении сохраняй полный текст этой лицензии, уведомления об авторских правах и ссылку на исходный проект. Для неизменённого официального файла Sumrak.exe достаточно встроенного текста лицензии, доступного в разделе «О программе».
+Можно бесплатно делиться копиями программы «Сумрак», публиковать их для скачивания и распространять программу целиком или по частям, в исходном или собранном виде. При любом распространении сохраняй полный текст этой лицензии, уведомления об авторских правах и ссылку на исходный проект. Для неизменённого официального файла Sumrak.exe достаточно встроенного текста лицензии, доступного в разделе «О программе».
 
 В каждой модификации, даже после переименования, сохрани указание автора оригинала и ссылку на проект из начала лицензии. Допускается равнозначный перевод. В изменённом приложении помести их в справку или раздел «О программе», в исходном коде — в README или другой заметный файл с указанием авторства.
 
@@ -25,7 +25,7 @@ https://github.com/step1ight/ScreenBlanker
 
 4. Право на продажу
 
-Только step1ight вправе продавать ScreenBlanker и разрешать продажу другим лицам в пределах принадлежащих ему прав. Другой человек или организация вправе продавать программу только по отдельному письменному разрешению step1ight, выданному именно этому лицу, и в пределах этого разрешения. Получатель не вправе передавать это разрешение другим.
+Только step1ight вправе продавать «Сумрак» и разрешать продажу другим лицам в пределах принадлежащих ему прав. Другой человек или организация вправе продавать программу только по отдельному письменному разрешению step1ight, выданному именно этому лицу, и в пределах этого разрешения. Получатель не вправе передавать это разрешение другим.
 
 Без такого разрешения запрещено продавать программу, её части и любые модификации на её основе, включая переименованные версии. Запрещено брать плату за их скачивание, получение копии, активацию или доступ к функциям, сдавать их в аренду и включать в платные комплекты, продукты или подписки.
 
@@ -43,26 +43,26 @@ step1ight сохраняет право выпускать и продавать
 
 ---
 
-ScreenBlanker License • Version 1.0
-Original author of ScreenBlanker (Sumrak, «Сумрак») — step1ight
+Sumrak License • Version 1.0
+Original author of Sumrak («Сумрак») — step1ight
 © 2026 step1ight
-https://github.com/step1ight/ScreenBlanker
+https://github.com/step1ight/Sumrak
 
 1. Scope and acceptance
 
-This license applies to ScreenBlanker releases that include it, starting with version 1.1.1. The software includes the Sumrak.exe application, source code, build scripts, tests, documentation and project artwork to the extent that step1ight has the right to license them.
+This license applies to Sumrak releases that include it, starting with version 1.1.1. The software includes the Sumrak.exe application, source code, build scripts, tests, documentation and project artwork to the extent that step1ight has the right to license them.
 
 The copyright holder, step1ight, grants every person and organization a worldwide, royalty-free, non-exclusive license for the duration of copyright. By installing, updating or running the software, or by modifying or distributing it under this license, you accept these terms. Reading this license alone does not constitute acceptance.
 
 2. Permitted uses
 
-You may download ScreenBlanker free of charge from GitHub or another lawful source. You may install, store, copy and run the software on any number of devices. You may study the source code, build and modify the software, create derivative works and maintain your own fork.
+You may download Sumrak free of charge from GitHub or another lawful source. You may install, store, copy and run the software on any number of devices. You may study the source code, build and modify the software, create derivative works and maintain your own fork.
 
-You may use the software for work and to earn income, including for paid presentations, monetized streams and professional services. You do not need to credit ScreenBlanker in that content. This license grants no rights to third-party software, images or other content displayed on the screens.
+You may use the software for work and to earn income, including for paid presentations, monetized streams and professional services. You do not need to credit Sumrak in that content. This license grants no rights to third-party software, images or other content displayed on the screens.
 
 3. Free distribution and attribution
 
-You may share copies of ScreenBlanker, make them available for download and distribute the software in whole or in part, in source or compiled form, free of charge. For all distribution, keep the full text of this license, copyright notices and the original project link. For an unmodified official copy of Sumrak.exe, the full license embedded in the About section is sufficient.
+You may share copies of Sumrak, make them available for download and distribute the software in whole or in part, in source or compiled form, free of charge. For all distribution, keep the full text of this license, copyright notices and the original project link. For an unmodified official copy of Sumrak.exe, the full license embedded in the About section is sufficient.
 
 Every modified version, including a renamed version, must retain the original author credit and project link at the beginning of this license. An equivalent translation is acceptable. Include both in Help or About in a modified app and in the README or another prominent attribution file in the source code.
 
@@ -70,7 +70,7 @@ When distributing a modified version, label it as unofficial and identify who ma
 
 4. Right to sell
 
-Only step1ight may sell ScreenBlanker and authorize others to sell it to the extent of the rights held by step1ight. Another person or entity may sell only with separate written permission from step1ight naming that person or entity, and only within the scope of that permission. Permission is non-transferable.
+Only step1ight may sell Sumrak and authorize others to sell it to the extent of the rights held by step1ight. Another person or entity may sell only with separate written permission from step1ight naming that person or entity, and only within the scope of that permission. Permission is non-transferable.
 
 Without this permission, you may not sell the software, its parts or any modified versions based on it, including renamed versions. You may not charge for downloading, obtaining a copy, activation or access to their features, rent them out or include them in paid bundles, products or subscriptions.
 

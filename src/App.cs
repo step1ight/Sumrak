@@ -16,7 +16,7 @@ using Screen=System.Windows.Forms.Screen;
 [assembly:AssemblyTitle("Сумрак")]
 [assembly:AssemblyProduct("Сумрак")]
 [assembly:AssemblyDescription("Затемнение мониторов, горячие клавиши и таймеры")]
-[assembly:AssemblyVersion("1.1.1.0")]
+[assembly:AssemblyVersion("1.1.2.0")]
 [assembly:AssemblyCopyright("© 2026 step1ight")]
 [assembly:System.Runtime.Versioning.TargetFramework(".NETFramework,Version=v4.8")]
 

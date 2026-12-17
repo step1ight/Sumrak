@@ -2,7 +2,7 @@
   <img src="docs/moon.png" width="72" height="72" alt="">
 </p>
 
-<h1 align="center">ScreenBlanker</h1>
+<h1 align="center">Sumrak · Сумрак</h1>
 
 <p align="center">
   <strong>Сумрак</strong> гасит выбранные экраны и возвращает окна на место.<br>
@@ -11,19 +11,19 @@
 
 <p align="center">
   Windows 10 / 11 &nbsp;·&nbsp; .NET Framework 4.8 &nbsp;·&nbsp;
-  <a href="https://github.com/step1ight/ScreenBlanker/releases/tag/v1.1.1">v1.1.1</a> &nbsp;·&nbsp;
-  <a href="LICENSE">ScreenBlanker License 1.0</a>
+  <a href="https://github.com/step1ight/Sumrak/releases/tag/v1.1.2">v1.1.2</a> &nbsp;·&nbsp;
+  <a href="LICENSE">Sumrak License 1.0</a>
 </p>
 
 <p align="center">
-  <a href="https://github.com/step1ight/ScreenBlanker/releases/latest/download/Sumrak.exe"><strong>↓ Скачать / Download Sumrak.exe</strong></a>
+  <a href="https://github.com/step1ight/Sumrak/releases/latest/download/Sumrak.exe"><strong>↓ Скачать / Download Sumrak.exe</strong></a>
   &nbsp; · &nbsp;
-  <a href="https://github.com/step1ight/ScreenBlanker/releases/latest">Релиз / Release</a>
+  <a href="https://github.com/step1ight/Sumrak/releases/latest">Релиз / Release</a>
 </p>
 
 ---
 
-<details name="screenblanker-language">
+<details name="sumrak-language">
 <summary><strong>English</strong> &nbsp;·&nbsp; Getting started, shortcuts and window placement</summary>
 
 ### Blank a screen without disconnecting it
@@ -34,7 +34,7 @@ Keep your main monitor on while watching a film or playing a game. Sumrak covers
 
 ### Get started
 
-1. Download [Sumrak.exe](https://github.com/step1ight/ScreenBlanker/releases/latest/download/Sumrak.exe) and run it. No installation or administrator account is required.
+1. Download [Sumrak.exe](https://github.com/step1ight/Sumrak/releases/latest/download/Sumrak.exe) and run it. No installation or administrator account is required.
 2. Click **Identify** to match the cards to your monitors. Sumrak detects connected screens automatically. Mirrored displays share one desktop surface and are controlled together.
 3. Click **Assign** to set a global shortcut. Try **Ctrl + Alt + 1**. A single key such as **F8** also works, but other apps will no longer receive it while Sumrak is running.
 4. Choose **Mode → Until toggled** or **Timer**. A timer can run from one second to 24 hours. Press the shortcut again to restore the screen early.
@@ -85,11 +85,11 @@ The build uses the .NET Framework C# compiler and embeds the artwork, WPF theme 
 
 ### License
 
-Original author of [ScreenBlanker](https://github.com/step1ight/ScreenBlanker) — **step1ight**, © 2026. The [ScreenBlanker License](LICENSE) allows free use, modification and redistribution under its terms. Selling the software or modified versions requires separate written permission from step1ight. Click the **ⓘ** icon next to Settings to read the full license in the app.
+Original author of [Sumrak](https://github.com/step1ight/Sumrak) — **step1ight**, © 2026. The [Sumrak License](LICENSE) allows free use, modification and redistribution under its terms. Selling the software or modified versions requires separate written permission from step1ight. Click the **ⓘ** icon next to Settings to read the full license in the app.
 
 </details>
 
-<details name="screenblanker-language" open>
+<details name="sumrak-language" open>
 <summary><strong>Русский</strong> &nbsp;·&nbsp; Быстрый старт, горячие клавиши и перенос окон</summary>
 
 ### Как погасить экран без отключения монитора
@@ -100,7 +100,7 @@ Original author of [ScreenBlanker](https://github.com/step1ight/ScreenBlanker) �
 
 ### Быстрый старт
 
-1. Скачай [Sumrak.exe](https://github.com/step1ight/ScreenBlanker/releases/latest/download/Sumrak.exe) и запусти его. Установка и права администратора не нужны.
+1. Скачай [Sumrak.exe](https://github.com/step1ight/Sumrak/releases/latest/download/Sumrak.exe) и запусти его. Установка и права администратора не нужны.
 2. Нажми **«Определить»**, чтобы увидеть номера экранов. «Сумрак» сам обнаружит подключённые мониторы. В режиме дублирования экраны показывают один рабочий стол и управляются вместе.
 3. Нажми **«Назначить»** и задай горячую клавишу. Например, **Ctrl + Alt + 1**. Можно выбрать и одну клавишу, например **F8**. Пока «Сумрак» работает, другие программы перестанут получать её нажатия.
 4. Открой **«Режим»** и выбери **«До повтора»** или **«По таймеру»**. Время задаётся от секунды до 24 часов. Повторное нажатие вернёт картинку раньше.
@@ -151,6 +151,6 @@ Original author of [ScreenBlanker](https://github.com/step1ight/ScreenBlanker) �
 
 ### Лицензия
 
-Автор оригинальной программы [ScreenBlanker](https://github.com/step1ight/ScreenBlanker) — **step1ight**, © 2026. [Лицензия ScreenBlanker](LICENSE) разрешает бесплатно использовать, изменять и распространять программу на её условиях. Для продажи программы и модификаций требуется отдельное письменное разрешение step1ight. Чтобы прочитать лицензию в приложении, нажми значок **ⓘ** рядом с настройками.
+Автор оригинальной программы [«Сумрак»](https://github.com/step1ight/Sumrak) — **step1ight**, © 2026. [Лицензия «Сумрака»](LICENSE) разрешает бесплатно использовать, изменять и распространять программу на её условиях. Для продажи программы и модификаций требуется отдельное письменное разрешение step1ight. Чтобы прочитать лицензию в приложении, нажми значок **ⓘ** рядом с настройками.
 
 </details>

@@ -128,6 +128,14 @@ namespace Nocturne
             b.RaiseEvent(new RoutedEventArgs(Button.ClickEvent));
             UpdateLayout();
         }
+        void CheckAbout(string heading)
+        {
+            UpdateLayout();
+            var labels=Children<TextBlock>(backdrop).Where(t=>t.IsVisible).Select(t=>t.Text);
+            Assert(labels.Contains(heading),"About heading: "+heading);
+            Assert(labels.Any(s=>s.StartsWith("v"+typeof(AppWindow).Assembly.GetName().Version.ToString(3)+" ",StringComparison.Ordinal) && s.Contains("step1ight")),"About subtitle: "+heading);
+            Assert(Children<Button>(backdrop).Any(b=>b.IsVisible && b.IsEnabled && b.Content as string=="https://github.com/step1ight/Sumrak"),"About repository: "+heading);
+        }
         static System.Drawing.Rectangle BoundsOf(IntPtr hwnd)
         {
             NativeRect r;
@@ -201,6 +209,7 @@ namespace Nocturne
             Console.WriteLine("window "+ActualWidth+"x"+ActualHeight+" scroll "+scroll.ScrollableHeight+" cards "+cards.ActualWidth+"x"+cards.ActualHeight);
             Snapshot("main");
             aboutButton.RaiseEvent(new RoutedEventArgs(Button.ClickEvent));Snapshot("license-ru");
+            CheckAbout("Сумрак");
             string[] license=File.ReadAllText("LICENSE").Replace("\r\n","\n").Split(new[]{"\n---\n"},StringSplitOptions.None);
             Assert(license.Length==2 && Children<TextBlock>(backdrop).Any(t=>t.Text==license[0].Trim()),"full Russian license");
             Click("English");Snapshot("license-en");
@@ -213,6 +222,7 @@ namespace Nocturne
             Options();Click("EU  ·  English");Snapshot("preferences-en");
             Assert(English && Settings.Read(file).English && Title=="Sumrak" && tray.ContextMenuStrip.Items[3].Text=="Quit","English mode, saved and tray");
             Click("Save");Snapshot("main-en");
+            About();CheckAbout("Sumrak");CloseDialog();
             Capture(id);Snapshot("capture-en");CloseDialog();
             GroupOptions();Snapshot("group-en");CloseDialog();
             ModeOptions(id);Click("Timer");Snapshot("timer-en");CloseDialog();

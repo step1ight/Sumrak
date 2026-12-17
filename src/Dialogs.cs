@@ -78,10 +78,10 @@ namespace Nocturne
             scroll.MaxHeight=430;
             var reader=Box(Space(scroll,0,3,3,3),"#14141E",11,Edge);
             var version=typeof(AppWindow).Assembly.GetName().Version.ToString(3);
-            var area=Dialog("ScreenBlanker · "+L("Сумрак","Sumrak"),
+            var area=Dialog(L("Сумрак","Sumrak"),
                 "v"+version+L("   ·   Автор — step1ight","   ·   By step1ight"),reader:reader);
 
-            const string project="https://github.com/step1ight/ScreenBlanker";
+            const string project="https://github.com/step1ight/Sumrak";
             var link=Btn(project,delegate {
                 try {System.Diagnostics.Process.Start(new System.Diagnostics.ProcessStartInfo(project){UseShellExecute=true});}
                 catch(Exception) {Notify(L("Не удалось открыть ссылку в браузере.","Couldn’t open the link in your browser."));}
